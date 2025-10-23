@@ -1,0 +1,15 @@
+##TITLE=Parameter List, ParaVision 360 V3.5
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=labuser
+$$ Write Options: Symbolic Enums
+$$ 2024-02-08 15:24:06.552 +0100  labuser@czc1517bb7
+$$ /opt/nmrdata/PV-360.3.5/data/labuser/20240208_145232_MDC_0213_sw_240208_inM_SJL_85_d13_CRP__1_42/10/pdata/1/id
+$$ process /opt/PV-360.3.5/prog/bin/parxserver
+##$DATASET_KEY=( 65 )
+<2.16.756.5.5.200.8323328.39502.1707402246.2522>
+##$DATASET_Modality=MR_Modality
+##$DATASET_ExperimentValid=Yes
+##END=
+$$ File finished by PARX at 2024-02-08 15:24:06.552 +0100

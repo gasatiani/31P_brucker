@@ -1,0 +1,12 @@
+##TITLE= Audit trail, TopSpin 4.3.0
+##JCAMPDX= 5.01
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= labuser
+$$ /opt/nmrdata/PV-360.3.5/data/labuser/20240208_121839_MDC_0213_sw_240208_inM_SJL_86_d13_CRP_1_40/8/pv2tsdata/1/audita.txt
+##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+(   1,<2024-02-09T11:19:51.441+0100>,<labuser>,<CZC1517BB7>,<parx>,<TopSpin 4.3.0>,
+      <Created by ParaVision>)
+##END=
+
+$$ hash MD5
+$$ 5F 88 52 E2 B6 F0 99 6B AD FB B9 88 42 3C CA 24

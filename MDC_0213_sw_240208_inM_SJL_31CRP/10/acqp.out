@@ -1,0 +1,15 @@
+##TITLE=Parameter List, ParaVision 360 V3.5
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=labuser
+$$ Write Options: Symbolic Enums, RLE encoded arrays, symbol visibility
+$$ 2024-02-08 16:09:25.926 +0100  labuser@czc1517bb7
+$$ /opt/nmrdata/PV-360.3.5/data/labuser/20240208_145232_MDC_0213_sw_240208_inM_SJL_85_d13_CRP__1_42/10/acqp.out
+$$ process /opt/PV-360.3.5/prog/bin/parxserver
+##$ACQ_sw_version=( 65 )
+<PV-360.3.5>
+##$ACQ_abs_time=(1707402888, 414, 60)
+$$ @vis= ACQP_OUT ACQ_sw_version ACQ_abs_time
+##END=
+$$ File finished by PARX at 2024-02-08 16:09:25.926 +0100

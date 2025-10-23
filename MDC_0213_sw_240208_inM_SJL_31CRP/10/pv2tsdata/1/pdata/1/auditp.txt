@@ -1,0 +1,29 @@
+##TITLE= Audit trail, TopSpin 4.3.0
+##JCAMPDX= 5.01
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= labuser
+$$ /opt/nmrdata/PV-360.3.5/data/labuser/20240208_145232_MDC_0213_sw_240208_inM_SJL_85_d13_CRP__1_42/10/pv2tsdata/1/pdata/1/auditp.txt
+##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+(   1,<2024-02-09T11:20:09.640+0100>,<labuser>,<CZC1517BB7>,<parx>,<TopSpin 4.3.0>,
+      <Created by ParaVision>)
+(   2,<2024-02-09T11:20:09.802+0100>,<labuser>,<CZC1517BB7>,<proc1d>,<TopSpin 4.3.0>,
+      <Start of raw data processing
+       em LB = 1 SI = 4K 
+       data hash MD5: 4K
+       38 D2 AD 39 F9 7C 93 EB 26 57 A8 1B 1D 92 C7 DE>)
+(   3,<2024-02-09T11:20:09.809+0100>,<labuser>,<CZC1517BB7>,<proc1d>,<TopSpin 4.3.0>,
+      <ft FT_mod = 6 PKNL = 1 SI = 4K 
+       data hash MD5: 4K
+       38 E5 BD B6 A6 DD 18 03 77 6C E7 7D 08 4F 9E F0>)
+(   4,<2024-02-09T11:20:09.832+0100>,<labuser>,<CZC1517BB7>,<proc1d>,<TopSpin 4.3.0>,
+      <apk 
+       data hash MD5: 4K
+       5F DA 91 43 D5 C2 3B E4 E7 40 EC 93 05 ED AE D5>)
+(   5,<2024-02-09T11:20:09.839+0100>,<labuser>,<CZC1517BB7>,<proc1d>,<TopSpin 4.3.0>,
+      <abs n ABSG = 5 
+       data hash MD5: 4K
+       E4 E3 06 13 44 85 C0 09 73 AE 11 56 83 23 94 E0>)
+##END=
+
+$$ hash MD5
+$$ B2 F1 F2 F6 61 76 E8 64 B0 6C 78 E0 C6 0C 13 19

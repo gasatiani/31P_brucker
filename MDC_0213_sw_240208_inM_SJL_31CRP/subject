@@ -1,0 +1,43 @@
+##TITLE=Parameter List, ParaVision 360 V3.4
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=rmnopt-nrj
+$$ Write Options: Symbolic Enums, RLE encoded arrays, symbol visibility
+$$ 2025-09-08 16:38:20.425 +0200  rmnopt-nrj@console11p7t
+$$ /opt/nmrdata/PV-360.3.4/data/rmnopt-nrj/20250908_162614_NADH_5mM_NAD__5mM_mix_nadh_nad__1_5/subject
+$$ process /opt/PV-360.3.4/prog/bin/parxserver
+##$SUBJECT_version_nr=3
+##$SUBJECT_name_string=( 64 )
+<Berlin_Cryoprobe^^^^>
+##$SUBJECT_id=( 60 )
+<Berlin_Cryoprobe>
+##$SUBJECT_instance_uid=( 65 )
+<2.16.756.5.5.200.8323328.35679.1756381567.8>
+##$SUBJECT_instance_creation_date=(1756381567, 632, 120)
+##$SUBJECT_dbirth=( 12 )
+<28 Aug 2025>
+##$SUBJECT_type=Other
+##$SUBJECT_gender=UNDEFINED
+##$SUBJECT_study_modalities=( 1 )
+MR_Modality
+##$SUBJECT_study_name=( 64 )
+<mix_nadh_nad+>
+##$SUBJECT_study_nr=5
+##$SUBJECT_study_instance_uid=( 65 )
+<2.16.756.5.5.200.8323328.5506.1757341574.1174>
+##$SUBJECT_study_date=(1757341574, 791, 120)
+##$SUBJECT_study_weight=0.001
+##$SUBJECT_study_operator=( 64 )
+<rmnopt-nrj>
+##$SUBJECT_study_instrument_position=Head_Supine
+##$CMN_study_use_ats=No
+$$ @vis= SUBJECT SUBJECT_version_nr SUBJECT_object SUBJECT_name_string
+$$ @vis= SUBJECT_id SUBJECT_instance_uid SUBJECT_instance_creation_date
+$$ @vis= SUBJECT_dbirth SUBJECT_type SUBJECT_gender SUBJECT_study
+$$ @vis= SUBJECT_study_modalities SUBJECT_study_name SUBJECT_study_nr
+$$ @vis= SUBJECT_study_instance_uid SUBJECT_study_date SUBJECT_study_weight
+$$ @vis= SUBJECT_study_operator SUBJECT_study_instrument_position
+$$ @vis= CMN_study_use_ats
+##END=
+$$ File finished by PARX at 2025-09-08 16:38:20.425 +0200

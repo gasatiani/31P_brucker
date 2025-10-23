@@ -1,0 +1,26 @@
+##TITLE=Parameter List, ParaVision 360 V3.5
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=labuser
+$$ Write Options: Symbolic Enums, RLE encoded arrays, symbol visibility
+$$ 2024-02-08 13:31:26.202 +0100  labuser@czc1517bb7
+$$ /opt/nmrdata/PV-360.3.5/data/labuser/20240208_121839_MDC_0213_sw_240208_inM_SJL_86_d13_CRP_1_40/8/pdata/1/methreco
+$$ process /opt/PV-360.3.5/prog/bin/parxserver
+##$PVM_SpectAutoProcessing=No
+##$PVM_SpectAutoPhaseCorr=( 1 )
+No
+##$PVM_SpectExpLineBroadening=( 1 )
+No
+##$PVM_SpectExpLineBroadeningHz=( 1 )
+0.01
+##$PVM_SpectAutoBaselineCorr=( 1 )
+No
+##$PVM_SpectZeroFillingFactor=( 1 )
+1
+##$PVM_SpectAutoProcessingPpmRange=( 1, 2 )
+27.4330317590999 27.3330317590999
+##$PVM_SpectAutoProcessingPeakNoiseRatio=10
+$$ @vis= MethodRecoGroup SpectAutoProcessing PVM_SpectAutoProcessing
+##END=
+$$ File finished by PARX at 2024-02-08 13:31:26.202 +0100
